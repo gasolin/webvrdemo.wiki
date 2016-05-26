@@ -23,6 +23,7 @@ Or, [fork this project](https://github.com/gasolin/webvrdemo) to start. Click up
 
 ## Take 360 image with Streeview app
 
+Search and download [streetview app](https://play.google.com/store/apps/details?id=com.google.android.street) from Play Store or App Store.
 
 ## Show image with A-Frame
 
