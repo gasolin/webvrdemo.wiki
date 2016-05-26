@@ -55,7 +55,7 @@ The position is defined with `position = "x y z"` value.
 ![webgl xyz](http://obviam.net/wp-content/uploads/2011/01/Vertices.png)
 
 
-## Exam
+## Your task
 
 Change colors and positions of existing elements,
 
