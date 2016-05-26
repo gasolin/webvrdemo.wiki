@@ -7,7 +7,7 @@ You will learn:
 ## Prerequisite
 
 * Android or iOS device
-* Please make sure you understand [Lab 1](LabBase) before following this Lab.
+* Please make sure you understand [first Lab](LabBase) before following this Lab.
 
 ## Import Library
 
@@ -54,7 +54,7 @@ You can copy and paste
 
 In the body section, or refer to [streetview.html](https://github.com/gasolin/webvrdemo/blob/gh-pages/streetview.html) where you forked.
 
-## Your Task
+## Your task
 
 * Replace your image in the `img` tag, then reload the page to see how it looks like.
 
