@@ -17,12 +17,19 @@ Search and download [Cardboard Camera app](https://play.google.com/store/apps/de
 
 ![Imgur](http://i.imgur.com/8zSj5qYl.png)
 
-## Show image with A-Frame
+Tap `camera` button to start take the photo.
 
 ![Imgur](http://i.imgur.com/qHO5T6Fl.png)
 
+Follow the direction of the red arrow. Turn around in steady speed to take a 360 panorama. 
+
+Though you can stop any time when you feel its sufficient.
+
 ![Imgur](http://i.imgur.com/QbU8YGZl.png)
 
+It takes some time to prepare the panorama photo. Once its done, you can view and share it via your photo app (on Android). On iOS you might need install `Google Photos`.
+
+## Show image with A-Frame
 
 You can copy and paste
 
@@ -36,6 +43,11 @@ You can copy and paste
 ```
 
 In the body section, or refer to [cardboardcam.html](https://github.com/gasolin/webvrdemo/blob/gh-pages/cardboardcam.html) where you forked.
+
+### Explain
+
+[a-curvedimage](https://aframe.io/docs/primitives/a-curvedimage.html) is inherit from a-cylinder. It means the images will be bend around the user.
+The `radius` is set to the default value of [a-sky](https://aframe.io/docs/primitives/a-sky.html#Attributes), so you will get the similar view distance. For 360 panorama, we set `theta-length="360"` to denote the image is surround the user for 360 degree. For partial panorama, you can set the value to what suit for your image.
 
 ## Your task
 
