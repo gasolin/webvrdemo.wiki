@@ -59,5 +59,5 @@ The position is defined with `position = "x y z"` value.
 
 Change colors and positions of existing elements,
 
-Check [Reference](https://aframe.io/docs/primitives/) and add `a-plane` under the box and sphere.
+Check [Reference](https://aframe.io/docs/primitives/) and add `a-plane` behind the box and sphere, set it's height and width to 20.
 
