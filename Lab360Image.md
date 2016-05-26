@@ -25,8 +25,12 @@ Or, [fork this project](https://github.com/gasolin/webvrdemo) to start. Click up
 
 Search and download [streetview app](https://play.google.com/store/apps/details?id=com.google.android.street) from Play Store or App Store.
 
+![Imgur](http://i.imgur.com/qDOZvK9l.png)
+
 ## Show image with A-Frame
 
+![Imgur](http://i.imgur.com/TPJ1tQul.png)
 
+![Imgur](http://i.imgur.com/gPBpFJUl.png)
 
 One of previous Lab's answer: https://jsfiddle.net/gasolin/cq7ffozd/
