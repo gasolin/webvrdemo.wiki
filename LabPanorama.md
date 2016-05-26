@@ -3,3 +3,15 @@
 You will learn:
 * take panorama image with Cardboard Camera app
 * a-curvedimage
+
+## Prerequisite
+
+* Android or iOS device
+* Please make sure you understand [Lab 1](LabBase) before following this Lab.
+
+[fork this project](https://github.com/gasolin/webvrdemo) to start. Click up right `fork` button on `https://github.com/gasolin/webvrdemo` github page, it will fork a clone to your own repository.
+
+## Take panorama image with Cardboard Camera app
+
+## Show image with A-Frame
+
