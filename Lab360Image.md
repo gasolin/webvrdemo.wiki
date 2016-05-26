@@ -54,6 +54,12 @@ You can copy and paste
 
 In the body section, or refer to [streetview.html](https://github.com/gasolin/webvrdemo/blob/gh-pages/streetview.html) where you forked.
 
+### Explain
+
+[a-sky](https://aframe.io/docs/primitives/a-sky.html) provide a large sphere to render our 360 image on it. Change the `radius` attribute will influence the distance between you and the 360 image.
+
+Define images, audio, video in [a-assets](https://aframe.io/docs/core/asset-management-system.html) could help A-Frame better manage memory resources.
+
 ## Your task
 
 * Replace your image in the `img` tag, then reload the page to see how it looks like.
