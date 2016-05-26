@@ -1,4 +1,4 @@
-Lab 1: create environment
+# Lab 1: create environment
 
 You will learn:
 
