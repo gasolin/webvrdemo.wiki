@@ -1,14 +1,30 @@
+# Lab 2: create 360 image
+
+You will learn:
+* take 360 image with Streeview app
+* a-asset
+
+## Prerequisite
+
+* Android or iOS device
+* Please make sure you understand [Lab 1](LabBase) before following this Lab.
+
 ## Import Library
 
 According to the [getting start guide](https://aframe.io/docs/guide/getting-started.html)
 
-We can drop a `script` tag straight into our HTML to include A-Frame in normal web page:
+To create a brand new WebVR web page, we can drop a `script` tag straight into our HTML to include A-Frame in normal web page:
 
 ```
 <script src="https://aframe.io/releases/0.2.0/aframe.min.js"></script>
 ```
 
-Or, you can download the template from [https://github.com/aframevr/aframe-boilerplate/](https://github.com/aframevr/aframe-boilerplate/).
+Or, [fork this project](https://github.com/gasolin/webvrdemo) to start. Click up right `fork` button on `https://github.com/gasolin/webvrdemo` github page, it will fork a clone to your own repository.
+
+## Take 360 image with Streeview app
+
+
+## Show image with A-Frame
 
 
 
