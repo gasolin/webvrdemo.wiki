@@ -31,4 +31,4 @@ In HTML body section. Hit `Run` button in jsfiddle to see how it changed.
 
 ## Explain
 
-You can reference element's document to find out what attribute it allow to set. Such as [<a-scene>](https://aframe.io/docs/core/scene.html), [<a-sky>](https://aframe.io/docs/primitives/a-sky.html), [<a-sphere>](https://aframe.io/docs/primitives/a-sphere.html)
+You can reference element's document to find out what attribute it allow to set. Such as [a-scene](https://aframe.io/docs/core/scene.html), [a-sky](https://aframe.io/docs/primitives/a-sky.html), [a-sphere](https://aframe.io/docs/primitives/a-sphere.html)
