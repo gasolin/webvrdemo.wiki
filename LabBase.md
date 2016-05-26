@@ -29,3 +29,6 @@ In HTML body section. Hit `Run` button in jsfiddle to see how it changed.
 
 ![Imgur](http://i.imgur.com/EqGRuK8.png)
 
+## Explain
+
+You can reference element's document to find out what attribute it allow to set. Such as [<a-scene>](https://aframe.io/docs/core/scene.html), [<a-sky>](https://aframe.io/docs/primitives/a-sky.html), [<a-sphere>](https://aframe.io/docs/primitives/a-sphere.html)
