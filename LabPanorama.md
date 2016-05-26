@@ -37,7 +37,7 @@ You can copy and paste
 
 In the body section, or refer to [cardboardcam.html](https://github.com/gasolin/webvrdemo/blob/gh-pages/cardboardcam.html) where you forked.
 
-## Your Task
+## Your task
 
 1. Replace your image in the `src` attribute of the `a-curvedimage` tag, then reload the page to see how it looks like.
 
