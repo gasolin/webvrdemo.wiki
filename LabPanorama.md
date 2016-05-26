@@ -22,3 +22,23 @@ Search and download [Cardboard Camera app](https://play.google.com/store/apps/de
 ![Imgur](http://i.imgur.com/qHO5T6Fl.png)
 
 ![Imgur](http://i.imgur.com/QbU8YGZl.png)
+
+
+You can copy and paste
+
+```
+<a-scene>
+  <a-curvedimage src="2016-05-23-14.51.12.jpg"
+    height="140" radius="100" theta-length="360"
+    rotation="0 0 0"></a-curvedimage>
+  <a-sky color="darkgrey"></a-sky>
+</a-scene>
+```
+
+In the body section, or refer to [cardboardcam.html](https://github.com/gasolin/webvrdemo/blob/gh-pages/cardboardcam.html) where you forked.
+
+Task:
+
+1. Replace your image in the `src` attribute of the `a-curvedimage` tag, then reload the page to see how it looks like.
+
+2. Reference the [previous Lab](Lab360Image), use `a-assets` and #id to define the image resource in `a-asset` tag.
