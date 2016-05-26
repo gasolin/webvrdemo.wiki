@@ -54,7 +54,7 @@ You can copy and paste
 
 In the body section, or refer to [streetview.html](https://github.com/gasolin/webvrdemo/blob/gh-pages/streetview.html) where you forked.
 
-## Task
+## Your Task
 
 * Replace your image in the `img` tag, then reload the page to see how it looks like.
 
