@@ -15,5 +15,10 @@ You will learn:
 
 Search and download [Cardboard Camera app](https://play.google.com/store/apps/details?id=com.google.vr.cyclops) from Play Store or App Store.
 
+![Imgur](http://i.imgur.com/8zSj5qYl.png)
+
 ## Show image with A-Frame
 
+![Imgur](http://i.imgur.com/qHO5T6Fl.png)
+
+![Imgur](http://i.imgur.com/QbU8YGZl.png)
