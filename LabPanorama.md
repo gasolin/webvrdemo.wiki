@@ -13,5 +13,7 @@ You will learn:
 
 ## Take panorama image with Cardboard Camera app
 
+Search and download [streetview app](https://play.google.com/store/apps/details?id=com.google.android.street) from Play Store or App Store.
+
 ## Show image with A-Frame
 
