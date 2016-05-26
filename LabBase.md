@@ -1,6 +1,13 @@
+Lab 1: create environment
+
+You will learn:
+
+* some basic elements such as a-scene, a-sky, a-sphere
+* set color and positions
+
 ## Prerequisite
 
-* Firefox or Chrome browser
+* [Firefox Developer Edition](https://www.mozilla.org/zh-TW/firefox/developer/)/Nightly or Chrome browser
 
 ## Start
 
@@ -18,5 +25,7 @@ You can copy and paste
 </a-scene>
 ```
 
-In HTML body section.
+In HTML body section. Hit `Run` button in jsfiddle to see how it changed.
+
+![Imgur](http://i.imgur.com/EqGRuK8.png)
 
